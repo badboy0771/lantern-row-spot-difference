@@ -1,0 +1,6 @@
+[
+  { "name": "1-market.jpg", "query": "?shot=play&level=0&found=3" },
+  { "name": "2-harbour.jpg", "query": "?shot=play&level=1&found=2&hint=1" },
+  { "name": "3-garden.jpg", "query": "?shot=play&level=2&found=4" },
+  { "name": "4-magnifier.jpg", "query": "?shot=play&level=2&found=5&lens=1" }
+]
